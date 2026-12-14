@@ -17,6 +17,7 @@ test.describe('Login', () => {
             tag: ['@smoke', '@regression'],
         },
         async ({ loginPage, page }) => {
+
             await test.step('Cuando inicio sesion con credenciales validas', async () => {
                 await loginPage.login(users.validUser.email, users.validUser.password);
             });
